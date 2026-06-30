@@ -20,6 +20,7 @@ Feel free to pull a request for new papers/codes about agentic robot learning.
 
 ## Coding Agents and Code-as-Policy
 > Agents that synthesize and execute code as the robot policy or controller, often improving it through multi-turn interaction with the environment.
+- [website 2026](https://research.nvidia.com/labs/gear/aspire/), ASPIRE: Agentic Skill Programming through Iterative Robot Exploration, [website](https://research.nvidia.com/labs/gear/aspire/)
 - [arXiv 2026.03](https://arxiv.org/abs/2603.22435), CaP-X: A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation
 - [arXiv 2026.03](https://arxiv.org/abs/2603.11558), RoboClaw: An Agentic Framework for Scalable Long-Horizon Robotic Tasks
 - [arXiv 2026.03](https://arxiv.org/abs/2603.04466), Act-Observe-Rewrite: Multimodal Coding Agents as In-Context Policy Learners for Robot Manipulation
@@ -32,6 +33,7 @@ Feel free to pull a request for new papers/codes about agentic robot learning.
 
 ## Agentic Self-Improvement, Play and Lifelong Learning
 > Agents that autonomously practice, evaluate themselves, diagnose failures, and accumulate reusable skills over time — turning real-world or simulated learning into an automated optimization loop.
+- [website 2026](https://research.nvidia.com/labs/gear/aspire/), ASPIRE: Agentic Skill Programming through Iterative Robot Exploration, [website](https://research.nvidia.com/labs/gear/aspire/)
 - 🌟 [arXiv 2026.06](https://arxiv.org/abs/2606.19419), RATs: Playful Agentic Robot Learning, [website](https://playful-rats.github.io/) / [code](https://github.com/Playful-RATs/rats)
 - [website 2026](https://research.nvidia.com/labs/gear/enpire/), ENPIRE: Agentic Robot Policy Self-Improvement in the Real World
 - [arXiv 2025.09](https://arxiv.org/abs/2509.15155), Self-Improving Embodied Foundation Models
